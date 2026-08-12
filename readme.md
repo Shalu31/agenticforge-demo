@@ -1,2 +1,1 @@
-# AgenticForge Demo
-This is my first commit.
+Created by the AI agent
